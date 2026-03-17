@@ -1,0 +1,67 @@
+.card {
+  position: relative;
+  margin-top: 14px;
+  background: #fefdf6;
+  border-radius: 1px;
+  padding: 24px 22px 20px;
+  transform: rotate(-1.3deg);
+  box-shadow:
+    2px 2px 0px rgba(0,0,0,0.08),
+    4px 6px 10px rgba(0,0,0,0.2),
+    7px 10px 24px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 640px) {
+  .card {
+    transform: rotate(-0.65deg);
+  }
+}
+
+.pinWrap {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.label {
+  margin-bottom: 14px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.name {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #2a1f0e;
+  width: 90px;
+  flex-shrink: 0;
+}
+
+.barWrap {
+  flex: 1;
+  background: #e8e4d8;
+  border-radius: 99px;
+  height: 5px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+
+.levelLabel {
+  font-size: 10px;
+  color: #7a6a50;
+  width: 44px;
+  text-align: right;
+  flex-shrink: 0;
+}

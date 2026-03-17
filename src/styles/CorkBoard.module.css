@@ -1,0 +1,55 @@
+.board {
+  min-height: 100vh;
+  background-color: #b5803a;
+  background-image: url('/images/cork.jpg');
+  background-size: cover;
+  background-repeat: repeat;
+  padding: 40px 24px 60px;
+}
+
+.grid {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+@media (max-width: 640px) {
+  .board {
+    padding: 28px 16px 48px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Skeleton */
+.skeleton {
+  position: relative;
+  margin-top: 14px;
+  background: rgba(254,253,246,0.5);
+  border-radius: 1px;
+  height: 160px;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+.skeletonWide {
+  grid-column: 1 / -1;
+  height: 120px;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+.error {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #fefdf6;
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  padding: 40px;
+}

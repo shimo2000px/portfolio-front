@@ -1,0 +1,91 @@
+.card {
+  grid-column: 1 / -1;
+  position: relative;
+  margin-top: 14px;
+  background: #fefdf6;
+  border-radius: 1px;
+  padding: 22px 24px 18px;
+  transform: rotate(0.5deg);
+  box-shadow:
+    2px 2px 0px rgba(0,0,0,0.08),
+    4px 6px 10px rgba(0,0,0,0.2),
+    7px 10px 24px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 640px) {
+  .card {
+    transform: rotate(0.25deg);
+  }
+}
+
+.pinWrap {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.label {
+  margin-bottom: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed rgba(0,0,0,0.1);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #2a1f0e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.summary {
+  font-size: 11px;
+  color: #7a6a50;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.service {
+  font-size: 10px;
+  color: #9a8a70;
+}
+
+.date {
+  font-size: 10px;
+  color: #9a8a70;
+  white-space: nowrap;
+}
