@@ -1,5 +1,5 @@
-import CorkBoard from "./pages/CorkBoard";
+import Wall from "./pages/Wall";
 
 export default function App() {
-  return <CorkBoard />;
+  return <Wall />;
 }

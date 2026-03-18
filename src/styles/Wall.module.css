@@ -1,0 +1,118 @@
+.wall {
+  position: relative;
+  background-color: #f5f0eb;
+  background-image:
+    radial-gradient(ellipse at 50% 0%,
+      rgba(255,220,150,0.15) 0%, transparent 55%),
+    repeating-linear-gradient(90deg,
+      transparent 0px, transparent 60px,
+      rgba(0,0,0,0.012) 60px, rgba(0,0,0,0.012) 61px),
+    repeating-linear-gradient(0deg,
+      transparent 0px, transparent 60px,
+      rgba(0,0,0,0.012) 60px, rgba(0,0,0,0.012) 61px);
+  min-height: 100vh;
+  padding-bottom: 64px;
+}
+
+/* ライト光のにじみ */
+.wall::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 180px;
+  background: radial-gradient(ellipse at 50% -10%,
+    rgba(255,200,100,0.18) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cardsArea {
+  padding: 0 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px 20px;
+  align-items: start;
+}
+
+/* スパン */
+.span2 { grid-column: span 2; }
+.span4 { grid-column: 1 / -1; }
+
+/* スケルトン */
+.skeleton {
+  position: relative;
+  margin-top: 14px;
+  background: rgba(0,0,0,0.06);
+  border-radius: 1px;
+  height: 180px;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+.error {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #7a6a50;
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  padding: 40px;
+}
+
+/* メモカード（わたしのこと） */
+.memoCard {
+  position: relative;
+  margin-top: 14px;
+  background: #fef9c3;
+  border-radius: 1px;
+  padding: 20px 16px 16px;
+  overflow: visible;
+  box-shadow:
+    0 2px 8px rgba(0,0,0,0.10),
+    0 4px 16px rgba(0,0,0,0.08);
+}
+
+.memoCard:hover {
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.15),
+    0 8px 28px rgba(0,0,0,0.12);
+}
+
+.memoTitle {
+  font-family: 'Caveat', cursive;
+  font-size: 15px;
+  font-weight: 600;
+  color: #5a4e30;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px dashed rgba(0,0,0,0.12);
+}
+
+.memoLine {
+  font-size: 12px;
+  color: #6b5c3e;
+  line-height: 1.9;
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+/* スマホ */
+@media (max-width: 640px) {
+  .cardsArea { padding: 0 14px; }
+  .cardsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .span2, .span4 { grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

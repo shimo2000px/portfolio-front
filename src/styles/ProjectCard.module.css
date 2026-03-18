@@ -5,15 +5,18 @@
   background: #fefdf6;
   border-radius: 1px;
   padding: 22px 20px 18px;
-  transform: rotate(1.9deg);
+  overflow: visible;
   box-shadow:
     2px 2px 0px rgba(0,0,0,0.08),
     4px 6px 10px rgba(0,0,0,0.2),
     7px 10px 24px rgba(0,0,0,0.15);
+  cursor: default;
 }
 
-@media (max-width: 640px) {
-  .featured { transform: rotate(0.95deg); }
+.featured:hover {
+  box-shadow:
+    3px 6px 14px rgba(0,0,0,0.28),
+    8px 16px 36px rgba(0,0,0,0.22);
 }
 
 /* --- Normal card (sticky note) --- */
@@ -22,29 +25,27 @@
   margin-top: 14px;
   border-radius: 1px;
   padding: 18px 16px 14px;
+  overflow: visible;
   box-shadow:
     2px 2px 0px rgba(0,0,0,0.08),
     4px 6px 10px rgba(0,0,0,0.2),
     7px 10px 24px rgba(0,0,0,0.15);
+  cursor: default;
 }
 
-.note:nth-child(odd)  { transform: rotate(-2.2deg); }
-.note:nth-child(even) { transform: rotate(1.1deg); }
-
-@media (max-width: 640px) {
-  .note:nth-child(odd)  { transform: rotate(-1.1deg); }
-  .note:nth-child(even) { transform: rotate(0.55deg); }
+.note:hover {
+  box-shadow:
+    3px 6px 14px rgba(0,0,0,0.28),
+    8px 16px 36px rgba(0,0,0,0.22);
 }
 
-.pinWrap {
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.label {
+.sectionLabel {
+  font-family: 'Caveat', cursive;
+  font-size: 14px;
+  font-weight: 600;
+  color: #7a6a50;
   margin-bottom: 10px;
+  letter-spacing: 0.04em;
 }
 
 .thumbnail {

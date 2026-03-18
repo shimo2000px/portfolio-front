@@ -5,25 +5,20 @@
   background: #fefdf6;
   border-radius: 1px;
   padding: 24px 28px 20px;
-  transform: rotate(-0.6deg);
+  overflow: visible;
   box-shadow:
     2px 2px 0px rgba(0,0,0,0.08),
     4px 6px 10px rgba(0,0,0,0.2),
     7px 10px 24px rgba(0,0,0,0.15);
+  cursor: default;
 }
 
-@media (max-width: 640px) {
-  .card {
-    transform: rotate(-0.3deg);
-  }
+.card:hover {
+  box-shadow:
+    3px 6px 14px rgba(0,0,0,0.28),
+    8px 16px 36px rgba(0,0,0,0.22);
 }
 
-.pinWrap {
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-}
 
 .inner {
   display: flex;
@@ -106,5 +101,7 @@
 }
 
 .chip:hover {
-  opacity: 0.8;
+  opacity: 1;
+  color: #ffffff;
+  background: #3d5280;
 }

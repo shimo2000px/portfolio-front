@@ -1,0 +1,16 @@
+.container {
+  width: 100%;
+  line-height: 0;
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 0.38; }
+  40%       { opacity: 0.26; }
+  70%       { opacity: 0.46; }
+}
+
+.bulbGlow {
+  animation: flicker 3s ease-in-out infinite;
+}
