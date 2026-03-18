@@ -4,28 +4,27 @@
   background: #fefdf6;
   border-radius: 1px;
   padding: 24px 22px 20px;
-  transform: rotate(-1.3deg);
+  overflow: visible;
   box-shadow:
     2px 2px 0px rgba(0,0,0,0.08),
     4px 6px 10px rgba(0,0,0,0.2),
     7px 10px 24px rgba(0,0,0,0.15);
+  cursor: default;
 }
 
-@media (max-width: 640px) {
-  .card {
-    transform: rotate(-0.65deg);
-  }
+.card:hover {
+  box-shadow:
+    3px 6px 14px rgba(0,0,0,0.28),
+    8px 16px 36px rgba(0,0,0,0.22);
 }
 
-.pinWrap {
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.label {
+.sectionTitle {
+  font-family: 'Caveat', cursive;
+  font-size: 14px;
+  font-weight: 600;
+  color: #7a6a50;
   margin-bottom: 14px;
+  letter-spacing: 0.04em;
 }
 
 .row {
