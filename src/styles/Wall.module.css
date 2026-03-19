@@ -103,6 +103,64 @@
   font-family: 'Noto Sans JP', sans-serif;
 }
 
+/* 2カラムセクション（左アプリ・右技術） */
+.twoColSection {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 20px;
+  align-items: start;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+/* 波線つき自己紹介 */
+.introSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 8px;
+}
+
+.wave {
+  flex: 1;
+  border-top: 2.5px wavy #b8a890;
+  opacity: 0.6;
+}
+
+.introText {
+  font-family: 'Yomogi', cursive;
+  font-size: 18px;
+  color: #5a4e38;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+}
+
+/* 壁書き見出し */
+.wallHeading {
+  grid-column: span 2;
+  font-family: 'Yomogi', cursive;
+  font-size: 26px;
+  color: #8a7a60;
+  padding: 16px 4px 4px;
+  letter-spacing: 0.05em;
+  text-shadow: 1px 1px 0px rgba(0,0,0,0.08);
+}
+
+.fullWallHeading {
+  grid-column: 1 / -1;
+  font-family: 'Yomogi', cursive;
+  font-size: 26px;
+  color: #8a7a60;
+  padding: 16px 4px 4px;
+  letter-spacing: 0.05em;
+  text-shadow: 1px 1px 0px rgba(0,0,0,0.08);
+}
+
 /* スマホ */
 @media (max-width: 640px) {
   .cardsArea { padding: 0 14px; }

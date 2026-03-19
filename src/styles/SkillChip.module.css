@@ -1,0 +1,30 @@
+.chip {
+  position: relative;
+  margin-top: 14px;
+  border-radius: 1px;
+  padding: 24px 14px 16px;
+  overflow: visible;
+  box-shadow:
+    2px 2px 0px rgba(0,0,0,0.08),
+    4px 6px 10px rgba(0,0,0,0.2),
+    7px 10px 24px rgba(0,0,0,0.15);
+  cursor: default;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+}
+
+.chip:hover {
+  box-shadow:
+    3px 6px 14px rgba(0,0,0,0.28),
+    8px 16px 36px rgba(0,0,0,0.22);
+}
+
+.name {
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2a1f0e;
+  text-align: center;
+}
